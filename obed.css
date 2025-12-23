@@ -1,0 +1,1368 @@
+@font-face{
+    font-family: myfont;
+    src: url(./gendev/Comfortaa/Comfortaa-VariableFont_wght.ttf);
+}
+
+*{
+    font-family: myfont;
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: #F5E9E2;
+    color: #2C3E50;
+}
+
+header{
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    margin: 100px;
+    margin-top: 4rem;
+}
+
+.nom{
+    font-size: 25px;
+    font-style: italic;
+    font-weight: 900;
+}
+
+
+.scroll-down{
+ transition: transform 0.3 ease;
+}
+
+.scroll-down:hover{
+    display: inline-block;
+    transform: translateY(5px);
+    color: #b68d40;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+#fa1{
+    color: #2C3E50;
+    position: relative;
+    left: 20rem;
+    
+}
+
+#fa2{
+    transition: 0ms;
+}
+
+#fa2:hover{
+    background-color: red;
+    
+}
+
+
+#close{   
+    background-color: #2C3E50;
+    color: #F5E9E2;
+    padding: 15px;
+    height: 10rem;
+    margin-top: 8rem;
+    display: flex;
+    border-radius: 8px;
+}
+  
+.moi{   
+    margin-left: 150px;
+    margin-top: 50px;
+}
+ 
+.adre{   
+   color: var(--troisieme-couleur);
+}
+ 
+.hb{   
+   margin-top: 80px;
+   margin-left: 60px;
+}
+ 
+#what{   
+   color: green;
+   height: 20px;
+   width: 100px;
+}
+ 
+#phone{   
+   color: cyan;
+}
+ 
+#insta{   
+   color: pink;
+}
+ 
+#pin{   
+   color: red;
+}
+ 
+#env{   
+   color: pink;
+}
+ 
+#tel{   
+   color: skyblue;
+}
+
+ 
+/**********************************************/
+ 
+
+.imgs{
+    height: 18rem;
+    width: 13rem;
+    display: block;
+    margin-left: 4rem;
+    margin-top: 3rem;
+}
+
+.de1{
+    color: #b68d40;
+    font-family: 'playfair Display';
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 5rem;
+}
+
+.img1{
+  height: 5rem;
+  width: 4rem;
+  margin-left: 3rem;
+  box-shadow: 5px;
+  border-radius: 5px;
+  background-image: url(./photosC/F1.jpg);
+  background-size: cover;
+}
+
+.img3{
+    height: 5rem;
+    width: 4rem;
+    margin-left: 3rem;
+    margin-top: 1rem;
+    box-shadow: 5px;
+    border-radius: 5px;
+    background-image: url(./photosC/H4.jpg);
+    background-size: cover;
+}
+
+.img2{
+    height: 5rem;
+    width: 4rem;
+    margin-left: 3rem;
+    margin-top: 1rem;
+    box-shadow: 5px;
+    border-radius: 5px;
+    background-image: url(./photosC/e1.jpg);
+    background-size: cover;
+}
+
+
+.cent{
+    height: 26rem;
+    width: 21rem;
+    margin-left: 13rem;
+    margin-top: -18rem;
+    background-image: url(./photosC/H14.jpg);
+    background-size: cover;
+    border-radius: 15px;
+}
+
+
+.de2{
+    width: 50%;
+    height: 20rem;
+    font-family: 'playfair Display';
+    font-size: 25px;
+    font-weight: 500;
+    align-items: center;
+    line-height: 40px;
+    word-spacing: 15px;
+    letter-spacing: 0.05rem;
+    margin-left: 45%;
+    margin-top: -15rem;
+    color: #7D2E2E;
+}
+
+/****************************************/
+/***************************************/
+
+.cool{
+    display: grid;
+    gap: 5rem;
+}
+
+.class1,.class2,.class3,.class4,.class5,.class6{
+    height: 20rem;
+    display: flex;
+    gap: 10rem;
+}
+
+
+.gum1{
+    height: 100%;
+    width: 17rem;
+    margin-left: 4rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-size: cover;
+    background-image: url(./photosC/H10.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum2{
+    background-image: url(./photosC/H11.jpg);
+    background-size: cover;
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum3{
+    background-image: url(./photosC/H12.jpg);
+    background-size: cover;
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/***************************************/
+
+
+.gum4{
+    height: 100%;
+    width: 17rem;
+    margin-left: 4rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/h1.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum5{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/H13.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum6{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/H14.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/***************************************/
+
+.gum7{
+    height: 100%;
+    width: 17rem;
+    margin-left: 4rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/h2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum8{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/H7.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum9{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/H9.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+/***************************************/
+
+.gum10{
+    height: 100%;
+    width: 17rem;
+    margin-left: 4rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-size: cover;
+    background-image: url(./photosC/H6.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum11{
+    background-image: url(./photosC/h3.jpg);
+    background-size: cover;
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum12{
+    background-image: url(./photosC/h4.jpg);
+    background-size: cover;
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/***************************************/
+
+
+.gum13{
+    height: 100%;
+    width: 17rem;
+    margin-left: 4rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/h5.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum14{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/H8.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum15{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E4.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/***************************************/
+
+.gum16{
+    height: 100%;
+    width: 17rem;
+    margin-left: 4rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E3.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum17{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/e1.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum18{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum19{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum20{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum21{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum22{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum23{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum24{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum25{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum26{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum27{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum28{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum29{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.gum30{
+    height: 100%;
+    width: 17rem;
+    box-shadow:  1px 1px 1pc 1px ;
+    border-radius: 10px;
+    background-image: url(./photosC/E2.jpg);
+    background-size: cover;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+
+/***********************************************************************************/
+/**RESPONSINVE DES TELEPHONE**/
+/**********************************************************************************/
+
+/***Téléphone très petits***/
+
+
+@media (min-width: 315px) and (max-width: 360px) {
+    header{
+      width: 100%;
+      margin: 15px 6px;
+    }
+
+    .nom{
+        font-size: 20px;
+        font-weight: 20px;
+    }
+    
+    #fa1{
+     position: relative;
+     left: -29.6rem;
+     font-size: 10px;
+    }
+    
+    #fa2{
+     position: relative;
+     left: -23rem;
+     font-size: 12px;
+    }
+
+    .de1{
+        font-size: 12px;
+        font-weight: 500;
+        margin-top: 3rem;
+        margin-left: -2rem;
+    }
+
+    .img1 ,.img2 ,.img3{
+      position: relative;
+      right: 6.5rem;
+      top: -1.3rem;
+    }
+
+    .cent{
+        height: 17rem;
+        width: 12rem;
+        margin-left: 5.7rem;
+        border-radius: 5px;
+    }
+
+    .de2{
+        width: 97%;
+        height: 10rem;
+        font-size: 15px;
+        font-weight: 500;
+        align-items: center;
+        line-height: 18px;
+        word-spacing: 5px;
+        letter-spacing: 0.05rem;
+        margin-left: 10px;
+        margin-top: 20px;
+    }
+
+    .gum1,.gum10,.gum11,
+    .gum12,.gum13,.gum14,
+    .gum15,.gum16,.gum9,
+    .gum17,.gum18,.gum2,
+    .gum8,.gum7,.gum6,
+    .gum5,.gum4,.gum3,
+    .gum191,.gum20,.gum21,
+    .gum22,.gum23,.gum24,
+    .gum25,.gum26,.gum27,
+    .gum28,.gum29,.gum30{
+        height: 18rem;
+        width: 13rem;
+
+    }
+
+    .gum2,.gum3,.gum5,.gum6,.gum8,
+    .gum9,.gum12,.gum11,.gum15,.gum14,.gum17,.gum18,.gum19,.gum20,.gum21,.gum22,
+    .gum23,.gum24,.gum25,.gum26,.gum27,.gum28,.gum29,.gum30,.gum31,.gum32,.gum33{
+        position: relative;
+        left: 4rem;
+        
+    }
+
+
+   .gum2{
+     position: relative;
+     top: 2.5rem;
+   }
+
+   .gum3{
+     top: 5.2rem;
+   }
+
+   .gum4{
+     position: relative;
+     top: 37rem;
+   }
+
+   .gum5{
+     top: 40rem;
+   }
+
+   .gum6{
+    top: 43rem;
+   }
+
+   .gum7{
+     position: relative;
+     top: 75rem;
+   }
+
+   .gum8{
+     top: 78rem;
+   }
+
+   .gum9{
+    top: 81rem;
+   }
+
+   .gum10{
+     position: relative;
+     top: 113rem;
+   }
+
+   .gum12{
+      top: 118rem;
+   }
+
+   .gum11{
+    top: 116rem;
+   }
+
+   .gum13{
+     position: relative;
+     top: 150rem;
+
+   }
+
+   .gum14{
+    top: 153rem;
+   }
+
+   .gum15{
+    top: 155rem;
+   }
+
+   .gum16{
+     position: relative;
+     top: 186rem;
+   }
+   
+   .gum17{
+     top: 188rem;
+   }
+
+   .gum18{
+     top: 190rem;
+   }
+
+    .gum19{
+     position: relative;
+     top: 192rem;
+   }
+   
+   .gum20{
+     top: 194rem;
+   }
+
+   .gum21{
+     top: 196rem;
+   }
+
+    .gum22{
+     position: relative;
+     top: 228rem;
+   }
+   
+   .gum23{
+     top: 230rem;
+   }
+
+   .gum24{
+     top: 232rem;
+   }
+
+    .gum25{
+     position: relative;
+     top: 264rem;
+   }
+   
+   .gum26{
+     top: 266rem;
+   }
+
+   .gum27{
+     top: 268rem;
+   }
+    
+    .gum28{
+     position: relative;
+     top: 300rem;
+   }
+   
+   .gum29{
+     top: 302rem;
+   }
+
+   .gum30{
+     top: 304rem;
+   }
+    .class1,.class2,.class3,.class4,
+    .class5,.class6,.class7,.class8,
+    .class9,.class10{
+      display: block;
+    }
+
+    #close{
+        height: auto;
+        display: flex;
+        border-radius: 3px;
+        font-size: 5px;
+        position: relative;
+        top: 220rem;
+    }
+
+    .moi,.hb{
+        position: relative;
+        right: 9.5rem;
+    }
+    
+}
+
+/***Téléphone standards***/
+
+
+@media (min-width: 360px) and (max-width: 480px) {
+
+    header{
+        width: 100%;
+        margin: 15px 6px;
+    }
+  
+    .nom{
+        font-size: 20px;
+        font-weight: 20px;
+    }
+      
+    #fa1{
+       position: relative;
+       left: -25.6rem;
+       font-size: 10px;
+    }
+      
+    #fa2{
+       position: relative;
+       left: -19rem;
+       font-size: 12px;
+    }
+  
+    .de1{
+        font-size: 13px;
+        font-weight: 600;
+        position: relative;
+        right: 3rem;
+        bottom: 2.4rem;
+    }
+  
+    .img1 ,.img2 ,.img3{
+        position: relative;
+        right: 4rem;
+        top: -2.3rem;
+    }
+  
+    .cent{
+        height: 17rem;
+        width: 12rem;
+        margin-left: 8rem;
+        border-radius: 5px;
+    }
+  
+    .de2{
+        width: 97%;
+        height: 10rem;
+        font-size: 15px;
+        font-weight: 500;
+        align-items: center;
+        line-height: 18px;
+        word-spacing: 5px;
+        letter-spacing: 0.05rem;
+        margin-left: 10px;
+        margin-top: 20px;
+    }
+  
+    .gum1,.gum10,.gum11,
+    .gum12,.gum13,.gum14,
+    .gum15,.gum16,.gum9,
+    .gum17,.gum18,.gum2,
+    .gum8,.gum7,.gum6,
+    .gum5,.gum4,.gum3 {
+        height: 15rem;
+        width: 10rem;
+  
+    }
+  
+    .gum2,.gum3,.gum5,.gum6,.gum8,.gum9,.gum12,.gum11,.gum15,.gum14,.gum17,.gum18{
+        position: relative;
+        left: 1.6rem;
+          
+    }
+     
+    .gum1{
+        position: relative;
+        right: 2.6rem;
+    }
+  
+    .gum2{
+       position: relative;
+       left: 13.6rem;
+       bottom: 15rem;
+    }
+  
+    .gum3{
+       bottom: 13rem;
+    }
+  
+    .gum4{
+       position: relative;
+       bottom: 8rem;
+       left: 9.5rem;
+    }
+  
+    .gum5{
+       bottom: 6rem;
+    }
+  
+    .gum6{
+      bottom: 21rem;
+      left: 13.5rem;
+    }
+  
+    .gum7{
+       position: relative;
+       bottom: -1rem;
+       left: -2.3rem;
+    }
+  
+    .gum8{
+       bottom: 14rem;
+       left: 13.4rem;
+    }
+  
+    .gum9{
+      bottom: 12rem;
+    }
+  
+    .gum10{
+       position: relative;
+       bottom: 7rem;
+       left: 9.5rem;
+    }
+  
+    .gum12{
+        bottom: 20rem;
+    }
+  
+    .gum11{
+      bottom: 5rem;
+      left: 13.5rem;
+    }
+  
+    .gum13{
+       position: relative;
+       top: 2rem;
+       right: 2.3rem;
+    }
+  
+    .gum14{
+        bottom: 13rem;
+        left: 13.5rem;
+    }
+  
+    .gum15{
+      bottom: 11rem;
+    }
+  
+    .gum16{
+       position: relative;
+       bottom: 6rem;
+       left: 9.5rem;
+    }
+     
+    .gum17{
+       bottom: 3.5rem;
+    }
+  
+    .gum18{
+       bottom: 18.3rem;
+       left: 13.5rem;
+    }
+      
+    .class1,.class2,.class3,.class4,.class5,.class6{
+        display: block;
+    }
+  
+    #close{
+        height: auto;
+        display: flex;
+        border-radius: 3px;
+        font-size: 5px;
+        position: relative;
+        bottom: 0;
+    }
+  
+    .moi,.hb{
+        position: relative;
+        right: 9.5rem;
+    }
+}
+
+/***Tablette très petits et téléphone large***/
+
+
+@media (min-width: 480px) and (max-width: 769px) {
+    header{
+        width: 100%;
+        margin: 0;
+    }
+  
+    .nom{
+        font-size: 20px;
+        font-weight: 800;
+        border: solid;
+        margin: 10px;
+    }
+      
+    #fa1{
+       position: relative;
+       right: 9rem;
+       font-size: 9px;
+    }
+      
+    #fa2{
+        position: relative;
+        right: 5rem;
+        font-size: 9px;
+    }
+  
+    .de1{
+        font-size: 17px;
+        position: relative;
+        right: 3rem;
+        bottom: 3rem;
+    }
+  
+
+    .img1 ,.img2 ,.img3{
+        width: 45px;
+        height: 60px;
+        position: relative;
+        bottom: 3rem;
+        right: 5.7rem;
+    }
+
+    .img2{
+        position: relative;
+        top: -95px;
+    }
+
+    .img3{
+        position: relative;
+        top: -110px;
+    }
+  
+    .cent{
+        height: 13rem;
+        width: 10rem;
+        margin-left: 8rem;
+        border-radius: 5px;
+        position: relative;
+        top: -4rem;
+        right: 3.3rem;
+    }
+
+
+
+    .bienv{
+        position: relative;
+        top: -1.6rem;
+        left: 5rem;
+    }
+  
+    .de2{
+        width: 90%;
+        height: 10rem;
+        font-size: 15px;
+        font-weight: 700;
+        align-items: center;
+        line-height: 25px;
+        word-spacing: 2px;
+        letter-spacing: 0.05rem;
+        margin-left: 0;
+         margin-top: 0;
+         position: relative;
+         top: -15rem;
+         right: -15rem;
+    }
+  
+    .gum1,.gum10,.gum11,
+    .gum12,.gum13,.gum14,
+    .gum15,.gum16,.gum9,
+    .gum17,.gum18,.gum2,
+    .gum8,.gum7,.gum6,
+    .gum5,.gum4,.gum3 {
+        height: 15rem;
+        width: 11rem;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        position: relative;
+        bottom: 8rem;
+        right: 0;
+    }
+
+    .gum11,.gum14,.gum17,.gum8,.gum5,.gum2{
+        position: relative;
+        right: 6rem;
+    }
+
+    .gum15,.gum18,.gum12,.gum9,.gum6,.gum3{
+        position: relative;
+        right: 12rem;
+    }
+  
+    .gum10,.gum11,.gum12{
+       position: relative; 
+       bottom: 28rem;
+    }
+    .gum4,.gum5,.gum6
+    {
+        position: relative;
+        bottom: 15rem;
+    }
+
+    .gum13,.gum14,.gum15{
+        position: relative; 
+        bottom: 53rem;
+    }
+
+    .gum7,.gum8,.gum9{
+        position: relative; 
+        bottom: 21rem;
+    }
+
+    .gum16,.gum17,.gum18{
+        position: relative; 
+        bottom: 60rem;
+    }
+
+   .cool{
+     height: auto;
+   }
+
+  
+
+   #close{
+     height: auto;
+     display: flex;
+     border-radius: 3px;
+     font-size: 5px;
+     position: relative;
+     bottom: 0;
+    }
+
+
+}
+
+
+/***Tablette en paysage et petits ordinateurs***/
+
+
+@media (min-width: 769px) and (max-width: 1025px) {
+    header{
+        width: 100%;
+        margin: 5px 3px;
+    }
+  
+    .nom{
+        font-size: 10px;
+        font-weight: 800;
+     }
+      
+    #fa1{
+       position: relative;
+       right: 44rem;
+       font-size: 9px;
+    }
+      
+    #fa2{
+        position: relative;
+        right: 63rem;
+        font-size: 9px;
+    }
+  
+    .de1{
+        font-size: 12px;
+        position: relative;
+        right: 31rem;
+        bottom: 3rem;
+    }
+  
+
+    .img1 ,.img2 ,.img3{
+        width: 45px;
+        height: 60px;
+        position: relative;
+        bottom: 5rem;
+        right: 4rem;
+    }
+
+    .img2{
+        position: relative;
+        top: -95px;
+    }
+
+    .img3{
+        position: relative;
+        top: -110px;
+    }
+  
+    .cent{
+        height: 16rem;
+        width: 13rem;
+        margin-left: 8rem;
+        border-radius: 8px;
+        position: relative;
+        top: -4.6rem;
+        right: 1.5rem;
+    }
+
+
+
+    .bienv{
+        position: relative;
+        top: -1.6rem;
+        left: 5rem;
+    }
+  
+    .de2{
+        width: 90%;
+        height: 10rem;
+        font-size: 10px;
+        font-weight: 500;
+        align-items: center;
+        line-height: 25px;
+        word-spacing: 3px;
+        letter-spacing: 0.05rem;
+        margin-left: 1rem;
+         margin-top: 0;
+    }
+  
+     .gum1,.gum10,.gum11,
+    .gum12,.gum13,.gum14,
+    .gum15,.gum16,.gum9,
+    .gum17,.gum18,.gum2,
+    .gum8,.gum7,.gum6,
+    .gum5,.gum4,.gum3,
+    .gum191,.gum20,.gum21,
+    .gum22,.gum23,.gum24,
+    .gum25,.gum26,.gum27,
+    .gum28,.gum29,.gum30 {
+        height: 10rem;
+        width: 6rem;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        position: relative;
+        bottom: 2rem;
+        right: 3rem;
+    }
+
+    .gum11,.gum14,.gum17,.gum8,.gum5,.gum2,.gum20,.gum23,.gum26,.gum29{
+        position: relative;
+        right: 10.5rem;
+    }
+
+    .gum15,.gum18,.gum12,.gum9,.gum6,.gum3,.gum18,.gum21,.gum24,.gum27,.gum30{
+        position: relative;
+        right: 18rem;
+    }
+  
+    .gum10,.gum11,.gum12{
+       position: relative; 
+       bottom: 41rem;
+    }
+    .gum4,.gum5,.gum6
+    {
+        position: relative;
+        bottom: 15rem;
+    }
+
+    .gum13,.gum14,.gum15{
+        position: relative; 
+        bottom: 43rem;
+    }
+
+    .gum7,.gum8,.gum9{
+        position: relative; 
+        bottom: 28rem;
+    }
+
+    .gum16,.gum17,.gum18{
+        position: relative; 
+        bottom: 65rem;
+    }
+
+    .gum19,.gum20,.gum21
+    {
+        position: relative;
+        bottom: 80rem;
+    }
+
+    .gum22,.gum23,.gum24{
+        position: relative; 
+        bottom: 95rem;
+    }
+
+    .gum25,.gum26,.gum27{
+        position: relative; 
+        bottom: 110rem;
+    }
+
+    .gum28,.gum29,.gum30{
+        position: relative; 
+        bottom: 125SSrem;
+    }
+
+   .cool{
+     height: auto;
+
+   }
+
+  
+
+    #close{
+        padding: 5px;
+        height: 8rem;
+        margin-bottom: 0rem;
+        display: flex;
+        border-radius: 3px;
+        font-size: 10px;
+    }
+
+    
+}
+
